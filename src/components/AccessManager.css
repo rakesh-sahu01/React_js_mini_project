@@ -1,0 +1,72 @@
+.access-manager {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.access-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.access-header h3 {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.role-selector {
+  background: rgba(15, 23, 42, 0.5);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 0.5rem;
+  border-radius: var(--border-radius-sm);
+  outline: none;
+  font-family: inherit;
+}
+
+.security-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.tag {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border-color);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.tag-secure {
+  background: rgba(16, 185, 129, 0.1);
+  border-color: rgba(16, 185, 129, 0.3);
+  color: var(--accent-emerald);
+}
+
+.access-denied {
+  background: rgba(244, 63, 94, 0.1);
+  padding: 1rem;
+  border-radius: var(--border-radius-sm);
+  color: var(--accent-rose);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.booking-details {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.booking-details strong {
+  color: var(--text-primary);
+}
